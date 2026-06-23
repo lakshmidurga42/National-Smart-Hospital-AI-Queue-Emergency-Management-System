@@ -1,0 +1,7 @@
+{
+  "name": "National Smart Hospital AI Queue & Emergency Management System",
+  "description": "A comprehensive AI-driven healthcare platform for national-level hospital resource optimization, emergency triage, and real-time queue management.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
