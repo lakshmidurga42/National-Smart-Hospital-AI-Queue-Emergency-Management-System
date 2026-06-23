@@ -1,0 +1,2 @@
+# National-Smart-Hospital-AI-Queue-Emergency-Management-System
+National Smart Hospital AI Queue &amp; Emergency Management System is an AI-based solution that optimizes patient flow and emergency handling. It prioritizes patients based on severity, reduces waiting time, and provides real-time tracking. The system improves hospital efficiency, ensures faster care for critical cases, and supports better decisions.!!
